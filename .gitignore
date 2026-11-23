@@ -1,0 +1,15 @@
+# Segurança
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+credentials/
+# Ambientes e temporários
+.idea/
+.vscode/
+target/
+build/
+*.log
+.DS_Store
